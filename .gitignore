@@ -1,3 +1,8 @@
 .venv/
 mlruns/
 confusion_matrix.png
+drift_report.html
+payload.json
+.pytest_cache/
+__pycache__/
+data/raw/churn_production_drifted.csv
